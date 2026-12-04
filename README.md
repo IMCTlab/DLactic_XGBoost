@@ -7,7 +7,7 @@ This repository represents the machine learning (ML) scripts used in the publica
 
 Overall, we used XGBoost to train the ML model for predicting D-lactic acid (D-LA) productions including D-LA titer, Ysp, and specific growth rate using medium formulations.
 XGBoost was used for comprehensive model training with random search strategy and 5-fold cross validation. 
-Input data were divided into 70% training and 30% testing sets, data splitting were randomly repeated 100 times for each ML iteration.
+Input data were divided into 80% training and 20% testing sets, data splitting were randomly repeated 100 times for each ML iteration.
 
 All analyses were performed under R version 4.5.2
 
