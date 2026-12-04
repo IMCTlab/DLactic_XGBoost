@@ -22,3 +22,5 @@ Raw data required for analysis are deposited in this repository and can be found
 * [reshape2](https://cran.r-project.org/web/packages/reshape2/index.html)
 * [dplyr](https://github.com/tidyverse/dplyr)
 * [readxl](https://readxl.tidyverse.org/)
+* [ComplexHeatmap](https://github.com/jokergoo/ComplexHeatmap)
+* [Circlize](https://cran.r-project.org/web/packages/circlize/index.html)
